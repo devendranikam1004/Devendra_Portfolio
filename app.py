@@ -28,6 +28,14 @@ skills_data = {
         "learned": ["Routes", "Templates", "Forms", "SQLite integration", "Static files", "Jinja templates"],
         "projects": ["Personal portfolio", "Contact form system", "Mini web apps"]
     },
+    "fastapi": {
+        "name": "FastAPI",
+        "image": "images/fastapi.svg",
+        "rating": 3,
+        "description": "I use FastAPI to build fast, modern, and well-structured REST APIs with automatic documentation and data validation.",
+        "learned": ["Path & query parameters", "Pydantic models", "RESTful endpoints", "Request validation", "Swagger UI / OpenAPI docs", "Async route basics"],
+        "projects": ["Backend REST API services", "API endpoint practice projects"]
+    },
     "data-analytics": {
     "name": "Data Analytics",
     "icon": "fa-solid fa-chart-line",
@@ -84,6 +92,22 @@ skills_data = {
         "learned": ["Grid system", "Buttons", "Cards", "Navbar", "Responsive utilities"],
         "projects": ["Responsive web layouts", "UI practice pages"]
     },
+    "javascript": {
+        "name": "JavaScript",
+        "icon": "fa-brands fa-js",
+        "rating": 4,
+        "description": "I use JavaScript to add interactivity, dynamic behavior, and client-side logic to modern web applications.",
+        "learned": ["DOM manipulation", "Event handling", "ES6+ syntax", "Fetch API & JSON", "Form validation", "Async/Await"],
+        "projects": ["Interactive portfolio UI", "EmailJS contact integration", "Dynamic frontend components"]
+    },
+    "react-js": {
+        "name": "React.js",
+        "icon": "fa-brands fa-react",
+        "rating": 3,
+        "description": "I use React.js to build reusable UI components and responsive single-page frontend applications.",
+        "learned": ["Components & Props", "JSX", "State & Hooks (useState, useEffect)", "Event handling", "Conditional rendering", "API integration"],
+        "projects": ["Component-based UI apps", "Frontend web practice projects"]
+    },
     "sql": {
         "name": "SQL",
         "icon": "fa-solid fa-database",
@@ -99,6 +123,14 @@ skills_data = {
         "description": "I use Git and GitHub for version control and managing my projects.",
         "learned": ["Commit", "Push", "Pull", "Branches", "GitHub repositories"],
         "projects": ["Portfolio version control", "Project management"]
+    },
+    "ai-coding-tools": {
+        "name": "AI Coding Tools",
+        "icon": "fa-solid fa-robot",
+        "rating": 4,
+        "description": "I leverage modern AI coding tools to accelerate development, debug faster, refactor code, and boost engineering productivity.",
+        "learned": ["Prompt engineering for code", "AI-assisted debugging", "Code review & refactoring", "Test & boilerplate generation", "Rapid prototyping"],
+        "projects": ["Full-stack feature workflows", "Portfolio enhancements & automation"]
     },
     "numpy": {
         "name": "NumPy",
